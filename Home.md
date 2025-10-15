@@ -3,6 +3,8 @@
 이 문서는 지능IoT학과 홈페이지를 사용할 관리자와 유지/보수를 진행할 개발자를 위한 문서입니다.
 
 **홈페이지 URL**: https://iotcoss.org
+<br />
+
 **Figma URL**: https://www.figma.com/design/lKPd4sassrJ0Ti2mL8njGs/%EC%A7%80%EB%8A%A5IoT%ED%95%99%EA%B3%BC-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80?node-id=2056-14471&t=okY8wnAu19qbBpi0-1
 
 <br />
